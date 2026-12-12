@@ -1,0 +1,143 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+5 0 obj
+<< /Length 5200 >>
+stream
+BT /F2 18 Tf 1 0 0 1 254.44 787.89 Tm (Varshini D) Tj ET
+BT /F1 10 Tf 1 0 0 1 153.64 767.89 Tm (+91 9043421494 | varshinii1407@gmail.com | LinkedIn | GitHub) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.00 747.89 Tm (EDUCATION) Tj ET
+0.6 w 52 743.89 m 543.28 743.89 l S
+BT /F2 10.5 Tf 1 0 0 1 52.00 729.89 Tm (PSG College of Arts & Science) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 487.84 729.89 Tm (2022 - 2027) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.00 716.39 Tm (MSc Software Systems - 90*) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 52.00 701.39 Tm (Sri Gopalnaidu Higher Secondary School) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 487.84 701.39 Tm (2020 - 2022) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.00 687.89 Tm (Higher Secondary Certificate \(HSC\) - 85%) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 52.00 672.89 Tm (Sri Gopalnaidu Higher Secondary School) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 487.84 672.89 Tm (2019 - 2020) Tj ET
+BT /F1 10 Tf 1 0 0 1 52.00 659.39 Tm (Secondary School Leaving Certificate \(SSLC\) - 84%) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.00 638.39 Tm (INTERNSHIPS) Tj ET
+0.6 w 52 634.39 m 543.28 634.39 l S
+BT /F2 10.5 Tf 1 0 0 1 52.00 620.39 Tm (Software Engineer Intern) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 447.52 620.39 Tm (Aug 2025 - Feb 2026) Tj ET
+BT /F3 10 Tf 1 0 0 1 52.00 606.89 Tm (Pegasos Information & Technology) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 593.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 593.89 Tm (Built a Lead Management System to track leads, statuses, and deal values through an admin dashboard) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 580.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 580.39 Tm (Developed a Field Executive mobile app for real-time updates, attendance, and leave tracking, used by) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 566.89 Tm (10-15 field staff) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 52.00 549.39 Tm (PHP Developer Intern) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 447.52 549.39 Tm (May 2025 - Aug 2025) Tj ET
+BT /F3 10 Tf 1 0 0 1 52.00 535.89 Tm (Ardhas Technology) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 522.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 522.89 Tm (Revamped 20+ embassy websites, including Hong Kong, Vienna, Sydney, and Berlin, adding new features and) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 509.39 Tm (UI improvements) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 495.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 495.89 Tm (Fixed 50-100 system issues, improving website performance and reliability) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.00 476.39 Tm (PROJECTS) Tj ET
+0.6 w 52 472.39 m 543.28 472.39 l S
+BT /F2 10.5 Tf 1 0 0 1 52.00 458.39 Tm (CollabForge - Real-Time AI-Powered MERN Workspace) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 444.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 444.39 Tm (Objective: Built a real-time collaborative coding platform that enables multiple users to code, chat,) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 430.89 Tm (and receive AI-assisted programming support in a shared workspace.) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 417.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 417.39 Tm (Outcome: Achieved low-latency synchronization with real-time collaboration, integrated AI-powered code) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 403.89 Tm (assistance, and improved team productivity through seamless code sharing and communication.) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 390.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 390.39 Tm (Tools: React.js, Node.js, Express.js, MongoDB, Socket.IO, JavaScript, Git.) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 52.00 372.89 Tm (Comparative Analysis of Breast Cancer Classification Using ML Algorithms) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 358.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 358.89 Tm (Objective: Developed and compared multiple machine learning models to accurately classify breast cancer) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 345.39 Tm (using the Wisconsin Breast Cancer Dataset.) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 331.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 331.89 Tm (Outcome: Achieved 98% classification accuracy with Support Vector Machine \(SVM\) and evaluated model) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 318.39 Tm (performance using Precision, Recall, F1-Score, ROC-AUC, and Confusion Matrix.) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 304.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 304.89 Tm (Tools: Python, Scikit-learn, Pandas, NumPy, Matplotlib) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.00 285.39 Tm (TECHNICAL SKILLS) Tj ET
+0.6 w 52 281.39 m 543.28 281.39 l S
+BT /F2 10 Tf 1 0 0 1 52.00 267.39 Tm (Programming Languages:) Tj ET
+BT /F1 10 Tf 1 0 0 1 169.20 267.39 Tm (Python) Tj ET
+BT /F2 10 Tf 1 0 0 1 52.00 253.89 Tm (Frontend Development:) Tj ET
+BT /F1 10 Tf 1 0 0 1 164.10 253.89 Tm (HTML, CSS, JavaScript, React.js) Tj ET
+BT /F2 10 Tf 1 0 0 1 52.00 240.39 Tm (Backend Development:) Tj ET
+BT /F1 10 Tf 1 0 0 1 159.00 240.39 Tm (Node.js, Express.js) Tj ET
+BT /F2 10 Tf 1 0 0 1 52.00 226.89 Tm (Databases:) Tj ET
+BT /F1 10 Tf 1 0 0 1 108.00 226.89 Tm (MongoDB, MySQL) Tj ET
+BT /F2 10 Tf 1 0 0 1 52.00 213.39 Tm (Tools:) Tj ET
+BT /F1 10 Tf 1 0 0 1 87.60 213.39 Tm (Git, VS Code) Tj ET
+BT /F2 10 Tf 1 0 0 1 52.00 199.89 Tm (Computer Skills:) Tj ET
+BT /F1 10 Tf 1 0 0 1 138.60 199.89 Tm (MS Excel, MS Word, PowerPoint) Tj ET
+BT /F2 10 Tf 1 0 0 1 52.00 186.39 Tm (Soft Skills:) Tj ET
+BT /F1 10 Tf 1 0 0 1 118.20 186.39 Tm (Observant, Proactive, Resourceful, Deadline-oriented) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1973 >>
+stream
+BT /F2 11 Tf 1 0 0 1 52.00 781.89 Tm (CERTIFICATIONS) Tj ET
+0.6 w 52 777.89 m 543.28 777.89 l S
+BT /F2 10 Tf 1 0 0 1 56.00 763.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 763.89 Tm (Cloud Computing and Distributed Systems - NPTEL | 2023) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 750.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 750.39 Tm (Database Management Systems - NPTEL | 2023) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 736.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 736.89 Tm (Python for Data Science, AI & Development - IBM | 2024) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 723.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 723.39 Tm (TCS iON Career Edge Young Professional - Tata Consultancy Services | 2024) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 709.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 709.89 Tm (Big Data with Apache Spark and Hadoop - IBM | 2025) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 696.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 696.39 Tm (Foundations: Data, Data, Everywhere - Google | 2025) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.00 676.89 Tm (CO-CURRICULAR ACTIVITIES) Tj ET
+0.6 w 52 672.89 m 543.28 672.89 l S
+BT /F2 10 Tf 1 0 0 1 56.00 658.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 658.89 Tm (Presented a research paper titled "A Comparative Study of Machine Learning Classifiers for Breast) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 645.39 Tm (Cancer Detection and Classification") Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 631.89 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 631.89 Tm (Served as Class Representative \(3rd Year\), coordinating academic and co-curricular activities) Tj ET
+BT /F2 10 Tf 1 0 0 1 56.00 618.39 Tm (-) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 618.39 Tm (Participated in workshops on Spring Boot and Deep Learning with Quantum Computing at Madras Institute) Tj ET
+BT /F1 10 Tf 1 0 0 1 66.00 604.89 Tm (of Technology, Anna University, Chennai) Tj ET
+BT /F2 11 Tf 1 0 0 1 52.00 585.39 Tm (LANGUAGES) Tj ET
+0.6 w 52 581.39 m 543.28 581.39 l S
+BT /F1 10 Tf 1 0 0 1 52.00 567.39 Tm (Tamil, English) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000081 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000000288 00000 n 
+0000005540 00000 n 
+0000005692 00000 n 
+0000007717 00000 n 
+0000007869 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+7918
+%%EOF
